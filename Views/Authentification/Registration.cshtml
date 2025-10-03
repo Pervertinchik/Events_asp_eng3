@@ -1,0 +1,34 @@
+﻿@{
+    Layout = "/Views/Shared/_Layout2.cshtml";
+}
+
+
+<html>
+<head>
+    <title>Registration</title>
+
+</head>
+
+<body>
+
+
+    <div class="center">
+    <form method="post">
+    
+            
+            <input name="login" type="text" value="Login" align="center" /><br />
+            <input name="password" type="text" value="Password" align="center" /><br />
+            <input name="email" type="text" value="E-mail" align="center" /><br /> <br />
+            <input type="submit" value="Submit" align="center" /><br />
+            <label>@ViewBag.Error</label><br />
+            @Html.ActionLink("Вход", "Index")
+
+        
+
+    </form>
+
+    </div>
+
+</body>
+
+</html>
